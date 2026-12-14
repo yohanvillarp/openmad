@@ -29,7 +29,7 @@ jobs:
         run: npm --prefix apps/web run build
 
       - name: Ejecutar Auditoria Lighthouse CI
-        uses: treosh/lighthouse-ci-action@v12
+        uses: treosh/lighthouse-ci-action@v13
         with:
           configPath: ./.lighthouserc.json
           uploadHandler: temporary-public-storage
